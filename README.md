@@ -1,5 +1,5 @@
 <!-- Header -->
-<img src="./assets/header.svg" width="100%" alt="Taeyeon Yoon"/>
+<img src="./assets/banner-top.svg" width="100%" alt="Taeyeon Yoon"/>
 
 <div align="center">
 
@@ -164,4 +164,4 @@ B2B marketplace where pharmacies order from pharmaceutical companies, **still ru
 </picture>
 
 <!-- Footer -->
-<img src="./assets/footer.svg" width="100%" alt="footer"/>
+<img src="./assets/banner-bottom.svg" width="100%" alt="footer"/>
