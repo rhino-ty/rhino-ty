@@ -27,7 +27,7 @@
 
 I'm **Taeyeon Yoon** (a.k.a. 윤뿔소 🦏), a product-minded developer who asks *"why does this feature exist?"* before *"how do I build it?"*
 
-- 🏢 I run **HT Moru (현태정보)** and build its products end to end: database, API, screens, and the paperwork regulators ask for.
+- 🏢 I run **HT Moru (현태정보)** as CEO. We operate our own product, **TTiRingGo**, and take on contract development for other businesses. I build both end to end: database, API, screens, and the paperwork regulators ask for.
 - 🔨 *Moru* means **anvil**, the place where tools get made. When something is inconvenient, I build the tool for it.
 - 🧱 I like the unseen part that holds a product up: billing that never double-charges, rules that run themselves, history that explains itself.
 
@@ -36,12 +36,11 @@ I'm **Taeyeon Yoon** (a.k.a. 윤뿔소 🦏), a product-minded developer who ask
 
 **⚡ Right now**
 
-| | |
-|---|---|
-| 🏢 | CEO @ **HT Moru** |
-| 📨 | Running **[TTiRingGo](https://ttiringgo.com)** |
-| ✍️ | Writing on **[velog](https://velog.io/@okko8522)** |
-| 📍 | Seoul, Korea |
+- 🏢 CEO @ **HT Moru**
+- 📨 Running **[TTiRingGo](https://ttiringgo.com)**
+- 🛠 Building client systems on contract
+- ✍️ Writing on **[velog](https://velog.io/@okko8522)**
+- 📍 Seoul, Korea
 
 </td>
 </tr>
@@ -62,18 +61,42 @@ A bulk-messaging service for Korean small businesses, **live at [ttiringgo.com](
 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_18-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
+<sub>Alongside TTiRingGo, HT Moru builds software for other businesses on contract. A few of those, plus the product I worked on before:</sub>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 📦 Factory shipping system
-<sub>2025 – 2026 · Client project, built alone</sub>
+<sub>2025 – 2026 · Contract project, built alone</sub>
 
 A QR-based shipping system for a manufacturer, so every unit is recorded with a scan on the spot and every team sees the same record.
 
 I shaped it on site with the people who use it, then built it end to end. **In production since 2026.**
 
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍙 Food company website
+<sub>2026 · Contract project</sub>
+
+Official website for a food company, with its food-safety certification kept up to date automatically so an expired claim never stays on the page.
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 Business apps on Android and iOS
+<sub>2024</sub>
+
+Kept business apps on Android and iOS running: platform upgrades so they stay on the stores, releases and upkeep.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
@@ -87,47 +110,25 @@ B2B marketplace where pharmacies order from pharmaceutical companies, **still ru
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🍙 Food company website
-<sub>2026 · Client project</sub>
-
-Official website for a food company, with its food-safety certification kept up to date automatically so an expired claim never stays on the page.
-
-![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 Business apps on Android and iOS
-<sub>2024</sub>
-
-Kept business apps on Android and iOS running: platform upgrades so they stay on the stores, releases and upkeep.
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-
-</td>
-</tr>
 </table>
 
 ## 🛤 Journey
 
-| | |
-|:---:|---|
-| ![](https://img.shields.io/badge/2026-10B981?style=flat-square) | **CEO · HT Moru (현태정보)**<br/><sub>Running the company and building [TTiRingGo](https://ttiringgo.com) and client systems</sub> |
-| ![](https://img.shields.io/badge/2024-34D399?style=flat-square) | **NAVER Boostcamp Web · Mobile 9th**<br/><sub>[TroublePainter](https://github.com/boostcampwm-2024/web30-stop-troublepainter), a real-time drawing quiz game (CRDT · Socket.IO)</sub> |
-| ![](https://img.shields.io/badge/2023-6EE7B7?style=flat-square) | **Frontend developer · MofS**<br/><sub>[Platpharm](https://www.platpharm.co.kr), pharmacy ↔ pharma B2B platform</sub> |
-| ![](https://img.shields.io/badge/2022-D1FAE5?style=flat-square) | **Code States FE 41st**<br/><sub>[Mat:P](https://github.com/rhino-ty/seb41_main_012), my first team project. Right after: [Wingle](https://github.com/Wingle-SMWU/Wingle-Frontend) (frontend lead, 13 people) · [VarGen](https://github.com/rhino-ty/VarGen)</sub> |
+<table>
+<tr><td><img src="https://img.shields.io/badge/2025%20%E2%80%93%20now-10B981?style=flat-square"/></td><td><b>HT Moru (현태정보) · Developer → CEO (2026.06)</b><br/><sub>Building since 2025: our own product <a href="https://ttiringgo.com">TTiRingGo</a>, plus contract projects for other businesses</sub></td></tr>
+<tr><td><img src="https://img.shields.io/badge/2024-34D399?style=flat-square"/></td><td><b>NAVER Boostcamp Web · Mobile 9th</b><br/><sub><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter">TroublePainter</a>, a real-time drawing quiz game (CRDT · Socket.IO)</sub></td></tr>
+<tr><td><img src="https://img.shields.io/badge/2023-6EE7B7?style=flat-square"/></td><td><b>Frontend developer · MofS</b><br/><sub><a href="https://www.platpharm.co.kr">Platpharm</a>, pharmacy ↔ pharma B2B platform</sub></td></tr>
+<tr><td><img src="https://img.shields.io/badge/2022-D1FAE5?style=flat-square"/></td><td><b>Code States FE 41st</b><br/><sub><a href="https://github.com/rhino-ty/seb41_main_012">Mat:P</a>, my first team project. Right after: <a href="https://github.com/Wingle-SMWU/Wingle-Frontend">Wingle</a> (frontend lead, 13 people) · <a href="https://github.com/rhino-ty/VarGen">VarGen</a></sub></td></tr>
+</table>
 
 ## ✍️ Recent writing
 
-| | |
-|---|---|
-| 🤖 [AI 에이전트에게 근육 기억을 심어주는 법: Skills와 Skills.sh](https://velog.io/@okko8522/AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%97%90%EA%B2%8C-%EA%B7%BC%EC%9C%A1-%EA%B8%B0%EC%96%B5%EC%9D%84-%EC%8B%AC%EC%96%B4%EC%A3%BC%EB%8A%94-%EB%B2%95-Skills%EC%99%80-Skills.sh-3zk5zw6y) | <sub>2026.05</sub> |
-| 🐘 [MySQL 있는데 왜 굳이 PostgreSQL이에요?](https://velog.io/@okko8522/PostgreSQL) | <sub>2026.01</sub> |
-| 📱 [왜 스마트폰은 바코드 대신 QR코드를 선호할까?](https://velog.io/@okko8522/%EC%99%9C-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%EC%9D%80-%EB%B0%94%EC%BD%94%EB%93%9C-%EB%8C%80%EC%8B%A0-QR%EC%BD%94%EB%93%9C%EB%A5%BC-%EC%84%A0%ED%98%B8%ED%95%A0%EA%B9%8C) | <sub>2025.09</sub> |
-| 🖌 [곡선 찾아 삼만리: 실시간 드로잉 웹에서 구현하는 곡선 드로잉 시스템](https://velog.io/@okko8522/%EA%B3%A1%EC%84%A0-%EC%B0%BE%EC%95%84-%EC%82%BC%EB%A7%8C%EB%A6%AC) | <sub>2025.01</sub> |
+<table>
+<tr><td>🤖 <a href="https://velog.io/@okko8522/AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%97%90%EA%B2%8C-%EA%B7%BC%EC%9C%A1-%EA%B8%B0%EC%96%B5%EC%9D%84-%EC%8B%AC%EC%96%B4%EC%A3%BC%EB%8A%94-%EB%B2%95-Skills%EC%99%80-Skills.sh-3zk5zw6y">AI 에이전트에게 근육 기억을 심어주는 법: Skills와 Skills.sh</a></td><td><sub>2026.05</sub></td></tr>
+<tr><td>🐘 <a href="https://velog.io/@okko8522/PostgreSQL">MySQL 있는데 왜 굳이 PostgreSQL이에요?</a></td><td><sub>2026.01</sub></td></tr>
+<tr><td>📱 <a href="https://velog.io/@okko8522/%EC%99%9C-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%EC%9D%80-%EB%B0%94%EC%BD%94%EB%93%9C-%EB%8C%80%EC%8B%A0-QR%EC%BD%94%EB%93%9C%EB%A5%BC-%EC%84%A0%ED%98%B8%ED%95%A0%EA%B9%8C">왜 스마트폰은 바코드 대신 QR코드를 선호할까?</a></td><td><sub>2025.09</sub></td></tr>
+<tr><td>🖌 <a href="https://velog.io/@okko8522/%EA%B3%A1%EC%84%A0-%EC%B0%BE%EC%95%84-%EC%82%BC%EB%A7%8C%EB%A6%AC">곡선 찾아 삼만리: 실시간 드로잉 웹에서 구현하는 곡선 드로잉 시스템</a></td><td><sub>2025.01</sub></td></tr>
+</table>
 
 <div align="right"><sub>👉 more on <a href="https://velog.io/@okko8522">velog.io/@okko8522</a></sub></div>
 
