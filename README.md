@@ -1,5 +1,5 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:0F172B&height=220&section=header&text=Taeyeon%20Yoon&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=CEO%20%26%20Full-Stack%20Developer%20%C2%B7%20HT%20Moru&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Taeyeon Yoon"/>
+<img src="./assets/header.svg" width="100%" alt="Taeyeon Yoon"/>
 
 <div align="center">
 
@@ -163,4 +163,4 @@ Kept business apps on Android and iOS running: platform upgrades so they stay on
 </picture>
 
 <!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172B,100:10B981&height=120&section=footer&text=%F0%9F%A6%8F%20Charge%20forward%2C%20build%20the%20tool.&fontSize=18&fontColor=FFFFFF&fontAlignY=72" width="100%" alt="footer"/>
+<img src="./assets/footer.svg" width="100%" alt="footer"/>
