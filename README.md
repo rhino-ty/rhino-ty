@@ -10,6 +10,7 @@
 
 <br/><br/>
 
+<a href="https://htinformation.com"><img src="https://img.shields.io/badge/HT%20Info-151A7D?style=for-the-badge&logoColor=white" alt="HT Info"/></a>
 <a href="https://ttiringgo.com"><img src="https://img.shields.io/badge/TTiRingGo-10B981?style=for-the-badge&logo=googlemessages&logoColor=white" alt="TTiRingGo"/></a>
 <a href="https://velog.io/@okko8522"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white" alt="Velog"/></a>
 <a href="mailto:okko8522@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
@@ -27,7 +28,7 @@
 
 I'm **Taeyeon Yoon** (a.k.a. 윤뿔소 🦏), a product-minded developer who asks *"why does this feature exist?"* before *"how do I build it?"*
 
-- 🏢 I run **HT Info (현태정보)** as CEO. We operate our own product, **TTiRingGo**, and take on contract development for other businesses. I build both end to end: database, API, screens, and the paperwork regulators ask for.
+- 🏢 I run **[HT Info (현태정보)](https://htinformation.com)** as CEO. We operate our own product, **TTiRingGo**, and take on contract development for other businesses. I build both end to end: database, API, screens, and the paperwork regulators ask for.
 - 🔨 When something stays inconvenient, I build the tool that removes it.
 - 🧱 I like the unseen part that holds a product up: billing that never double-charges, rules that run themselves, history that explains itself.
 
@@ -36,7 +37,7 @@ I'm **Taeyeon Yoon** (a.k.a. 윤뿔소 🦏), a product-minded developer who ask
 
 **⚡ Right now**
 
-- 🏢 CEO @ **HT Info**
+- 🏢 CEO @ **[HT Info](https://htinformation.com)**
 - 📨 Running **[TTiRingGo](https://ttiringgo.com)**
 - 🛠 Building client systems on contract
 - ✍️ Writing on **[velog](https://velog.io/@okko8522)**
@@ -115,7 +116,7 @@ B2B marketplace where pharmacies order from pharmaceutical companies, **still ru
 ## 🛤 Journey
 
 <table>
-<tr><td><img src="https://img.shields.io/badge/2025%20%E2%80%93%20now-10B981?style=flat-square"/></td><td><b>HT Info (현태정보) · Developer → CEO (2026.06)</b><br/><sub>Building since 2025: our own product <a href="https://ttiringgo.com">TTiRingGo</a>, plus contract projects for other businesses</sub></td></tr>
+<tr><td><img src="https://img.shields.io/badge/2025%20%E2%80%93%20now-10B981?style=flat-square"/></td><td><b><a href="https://htinformation.com">HT Info (현태정보)</a> · Developer → CEO (2026.06)</b><br/><sub>Building since 2025: our own product <a href="https://ttiringgo.com">TTiRingGo</a>, plus contract projects for other businesses</sub></td></tr>
 <tr><td><img src="https://img.shields.io/badge/2024-34D399?style=flat-square"/></td><td><b>NAVER Boostcamp Web · Mobile 9th</b><br/><sub><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter">TroublePainter</a>, a real-time drawing quiz game (CRDT · Socket.IO)</sub></td></tr>
 <tr><td><img src="https://img.shields.io/badge/2023-6EE7B7?style=flat-square"/></td><td><b>Frontend developer · MofS</b><br/><sub><a href="https://www.platpharm.co.kr">Platpharm</a>, pharmacy ↔ pharma B2B platform</sub></td></tr>
 <tr><td><img src="https://img.shields.io/badge/2022-D1FAE5?style=flat-square"/></td><td><b>Code States FE 41st</b><br/><sub><a href="https://github.com/rhino-ty/seb41_main_012">Mat:P</a>, my first team project. Right after: <a href="https://github.com/Wingle-SMWU/Wingle-Frontend">Wingle</a> (frontend lead, 13 people) · <a href="https://github.com/rhino-ty/VarGen">VarGen</a></sub></td></tr>
